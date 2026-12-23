@@ -152,8 +152,6 @@ for real-world production environments.
 
 <!-- <img src="certificate/download5.png" width="33%">
   <img src="certificate/download6.png" width="33%">
-  https://www.figma.com/design/ZoOJzFVwC7NaLyIIRDIfYy/OnlyU?node-id=9-57&p=f&t=CBgTdLgPLyHsjJfx-0
-  https://myfans.jp/en
   -->
 
 <!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rao-code&show_icons=true&locale=en&layout=compact" alt="Rao-code" /></p>
